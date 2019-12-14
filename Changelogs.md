@@ -10,3 +10,7 @@ BETA-2 (14-12-2019)
 
 - Fixed initiation
 - Added coping old msc configuration (if msc was found) to SkillSystem (queue of loading settings now looks like: CBA config -> msc config if detected -> module settings)
+
+BETA-3 (14-12-2019)
+
+- Added custom settings module
