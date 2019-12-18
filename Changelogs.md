@@ -1,4 +1,5 @@
 [ACPL_SkillSystem]
+
 BETA-1 (12-12-2019)
 
 - Created 3 basic modules (settings, reset, exclude)
