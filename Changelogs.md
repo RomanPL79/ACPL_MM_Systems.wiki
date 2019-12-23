@@ -15,3 +15,7 @@ BETA-2 (14-12-2019)
 BETA-3 (14-12-2019)
 
 - Added custom settings module
+
+BETA-4 (23-12-2019)
+
+- Few changes in code - each module has own file now
