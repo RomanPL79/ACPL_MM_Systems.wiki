@@ -19,3 +19,14 @@ BETA-3 (14-12-2019)
 BETA-4 (23-12-2019)
 
 - Few changes in code - each module has own file now
+
+BETA-5 [28-12-2019]
+
+- Fixed few issues linked with execution of scripts and configs
+
+[ACPL_MM_Core]
+
+BETA-2 [28-12-2019]
+
+- Created Weather Module
+- Added DoMove function
